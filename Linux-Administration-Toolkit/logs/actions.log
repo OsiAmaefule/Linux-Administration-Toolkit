@@ -1,0 +1,17 @@
+2025-11-13 17:36:29 - Running setup users
+2025-11-13 19:32:43 - Running setup users
+2025-11-14 19:09:30 - Running setup users
+Fri Nov 14 19:11:06 EST 2025 - Starting user setup
+Fri Nov 14 19:11:06 EST 2025 - Ready: # username in group
+Fri Nov 14 19:11:06 EST 2025 - Ready: alice in developers
+Fri Nov 14 19:11:06 EST 2025 - Ready: bob in designers
+Fri Nov 14 19:11:06 EST 2025 - Ready: charlie in developers
+2025-11-21 18:49:14 - Adding CSV entry
+2025-11-21 18:49:42 - Added CSV entry: testing1,testing primary group,testingCode
+2025-11-21 19:04:59 - Adding CSV entry
+2025-11-21 19:05:27 - Added CSV entry: testingUsername,testingPrimaryGroup,testing fullname
+2025-11-22 17:18:14 - Adding CSV entry
+2025-11-22 17:18:33 - Added CSV entry: testingName,testingPG,TestingProject
+2025-11-22 17:40:50 - Adding CSV entry
+2025-11-24 12:06:33 - Adding CSV entry
+2025-11-24 19:19:15 - Running home backup
